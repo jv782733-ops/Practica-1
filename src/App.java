@@ -44,7 +44,7 @@ public class App {
 
     private static void mostrar(int[] arr) {
         for (int n : arr) {
-            System.out.printf("%5d", n);
+            System.out.printf("%7d", n);
         }
         System.out.println();
     }

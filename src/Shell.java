@@ -60,8 +60,8 @@ public class Shell {
     private static void imprimirArreglo(String etiqueta, int[] arr) {
         System.out.printf("%-8s", etiqueta);
         for (int num : arr) {
-            System.out.printf("%5d", num);
+            System.out.printf("%7d", num);
         }
-        System.out.println();
+        
     }
 }
